@@ -1,133 +1,169 @@
-# 👋 Hi, I'm Aryan Harnoli
+<div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=aryanharnoli11&label=Profile%20Views&color=6C63FF&style=for-the-badge)](https://github.com/aryanharnoli11)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/aryanharnoli11)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aryan%20Harnoli&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full%20Stack%20%7C%20AI%20Builder&descAlignY=55&descSize=18"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Frontend+Engineer;AI+%2B+LLM+Enthusiast;400%2B+DSA+Problems+Solved)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=🚀+Full+Stack+Engineer;🤖+AI+%2B+LLM+Application+Builder;⚡+React.js+%7C+Node.js+%7C+LangChain;☁️+AWS+Certified+Developer;🧩+DSA+Problem+Solver)](https://git.io/typing-svg)
 
----
+<br/>
 
-## 🚀 About Me
+[![Profile Views](https://komarev.com/ghpvc/?username=aryanharnoli11&label=Profile+Views&color=A78BFA&style=for-the-badge)](https://github.com/aryanharnoli11)
+[![GitHub followers](https://img.shields.io/github/followers/aryanharnoli11?label=Followers&style=for-the-badge&color=A78BFA)](https://github.com/aryanharnoli11)
 
-🎓 **MCA Student** at Graphic Era Hill University, Dehradun *(Jun 2024 – May 2026)* | CGPA: 7.7/10
-💻 **Software Engineer** skilled in Full-Stack & Frontend Development, React.js, Node.js & AI-integrated platforms
-🏢 **Project Intern** at IIT Roorkee – Virtual Labs, Electrical Engineering Department
-🤖 Building AI-powered apps with **LangChain, RAG & LLMs**
-☁️ **AWS Certified** – Cloud Practitioner Essentials & Machine Learning Path
-✨ Passionate about writing clean, maintainable, production-grade code
+</div>
 
 ---
 
-## ⚡ Current Focus
+<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-```
-Learning:
-  - System Design & Scalable Architectures
-  - Advanced AI/LLM Application Development
-  - AWS Cloud Services
+## 🧑‍💻 About Me
 
-Working On:
-  - Virtual Lab Simulation Modules (IIT Roorkee)
-  - AI-Enhanced Web Applications
-  - DSA Problem Solving
+```yaml
+name       : Aryan Harnoli
+location   : Roorkee, Uttarakhand, India
+education  : MCA @ GEHU Dehradun (2024–2026) | CGPA: 7.7
+role       : Project Intern @ IIT Roorkee
+focus      : Full Stack · AI/LLM · Cloud
+email      : aryanharnoli83@gmail.com
 ```
 
+- 🏢 **Project Intern** at **IIT Roorkee** – Virtual Labs, EE Dept
+- 🤖 Building with **LangChain, RAG & LLMs** in production
+- ☁️ **AWS Certified** – Cloud Practitioner & ML Path
+- 🧩 Passionate about **DSA**, system design & scalable code
+- ⚡ I write clean, maintainable, **production-grade** code
+
+<br clear="right"/>
+
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Arsenal
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,java,python,js,react,nodejs,express,html,css,mongodb,mysql,git,github,aws,vscode,netlify,vercel)](https://skillicons.dev)
+<div align="center">
 
-| Domain | Technologies |
-|---|---|
-| **Languages** | C, C++, Java, Python, JavaScript (ES6+) |
-| **Frontend** | React.js, HTML5, CSS3, Responsive Design, jsPlumb |
-| **Backend** | Node.js, Express.js, RESTful APIs, MVC |
-| **AI / LLM** | LangChain, RAG, Large Language Models, Prompt Engineering |
-| **Databases** | MySQL, MongoDB, SQL |
-| **Tools** | Git, GitHub, AWS, VS Code, Netlify, Vercel |
+### Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Backend & Database
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+
+### AI / Cloud / Tools
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+
+</div>
 
 ---
 
 ## 💼 Experience
 
-### 🏢 Project Intern – Virtual Labs | IIT Roorkee
-📌 *Electrical Engineering Department | Dec 2025 – Present*
+<table>
+<tr>
+<td width="60px" align="center">🏛️</td>
+<td>
 
-- ⚡ Engineered reusable **React.js** components for 5+ simulation modules, improving page load performance by **25%**
-- 🔗 Architected interactive workflows & circuit diagrams using **jsPlumb** for 200+ student users
-- 🤖 Integrated an **LLM-powered chatbot** using LangChain & RAG, reducing query resolution time by **40%**
-- 🔧 Designed RESTful API integrations & refactored legacy code, cutting module load errors by **30%**
+**Project Intern – Virtual Labs | IIT Roorkee**
+*Electrical Engineering Department · Dec 2025 – Present*
+
+</td>
+</tr>
+</table>
+
+> 🔹 Engineered reusable **React.js** components for 5+ simulation modules → **25% faster load time**
+>
+> 🔹 Architected interactive circuit diagrams with **jsPlumb** serving **200+ students**
+>
+> 🔹 Shipped an **LLM chatbot** (LangChain + RAG) → **40% faster query resolution**
+>
+> 🔹 Refactored REST API integrations → **30% fewer module load errors**
 
 ---
 
 ## 🌟 Featured Projects
 
-### 🧠 AI-Enhanced Machine Lab
-📌 *HTML, CSS, JavaScript, Web Speech API* • [Deployed on Netlify](https://netlify.com)
+<div align="center">
 
-- Built an interactive electrical machine lab simulation with an integrated **AI chatbot** for real-time guidance to 100+ users
-- Implemented **voice input & text-to-speech** using Web Speech API, reducing task completion time by **20%**
-- Increased average user session by **35%** by combining simulation, AI assistance & voice support
+| 🧠 AI-Enhanced Machine Lab | 💸 Smart Expense Tracker | 🗂️ Contact-Relationship-System |
+|:---:|:---:|:---:|
+| HTML · CSS · JS · Web Speech API | HTML · CSS · JS · PWA | C · DSA · Linked Lists · Graphs |
+| AI chatbot + voice I/O for 100+ users | Offline-first PWA, 50% faster retrieval | BFS/DFS CRM for 1000+ contacts |
+| Session time ↑ 35% | Cross-device responsive UI | 100% memory-safe execution |
+| [🔗 Netlify](https://netlify.com) | [🔗 Vercel](https://vercel.com) | [🔗 GitHub](https://github.com/aryanharnoli11/Contact-Relationship-System) |
 
----
-
-### 💸 Smart Expense Tracker
-📌 *HTML, CSS, JavaScript, PWA* • [Deployed on Vercel](https://vercel.com)
-
-- Developed a **Progressive Web App (PWA)** with offline-first architecture & real-time transaction logging
-- Created persistent client-side storage using localStorage, cutting data retrieval time by **50%**
-- Designed a **responsive, mobile-first UI** achieving full cross-device compatibility
-
----
-
-### 🗂️ Contact-Relationship-System
-📌 *C Language, Data Structures & Algorithms* • [Available on GitHub](https://github.com/aryanharnoli11/Contact-Relationship-System)
-
-- Developed a **C-based CRM system** using linked lists & graphs to manage 1,000+ contacts
-- Integrated **BFS/DFS traversal** algorithms for contact relationship mapping, improving search efficiency by **40%**
-- Achieved **100% memory-safe execution** by optimizing pointer management & memory allocation
+</div>
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-✅ **AWS Cloud Practitioner Essentials** – Completed AWS Cloud Training
-✅ **AWS Machine Learning Plan** – ML concepts, model deployment & AWS ML services
-✅ **C Training** – Spoken Tutorial, IIT Bombay
-✅ **Prompt Engineering Workshop** – IEEE, GEU
-✅ **TCS iON Career Edge** – Young Professional
+<div align="center">
 
----
+| Badge | Achievement |
+|:---:|:---|
+| ☁️ | **AWS Cloud Practitioner Essentials** – Amazon Web Services |
+| 🤖 | **AWS Machine Learning Path** – ML models & deployment |
+| 🎓 | **C Programming** – Spoken Tutorial, IIT Bombay |
+| 🔬 | **Prompt Engineering Workshop** – IEEE, GEU |
+| 💼 | **TCS iON Career Edge** – Young Professional |
 
-## 🌐 Coding Profiles & Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-aryanharnoli11-181717?style=for-the-badge&logo=github)](https://github.com/aryanharnoli11)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aryanharnoli-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/aryanharnoli)
-[![LeetCode](https://img.shields.io/badge/LeetCode-aryanharnolileetcode1108-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/aryanharnolileetcode1108)
-[![Email](https://img.shields.io/badge/Email-aryanharnoli83@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanharnoli83@gmail.com)
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
-![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aryanharnoli11&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanharnoli11&layout=compact&theme=tokyonight)
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aryanharnoli11&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanharnoli11&layout=compact&theme=tokyonight&border_radius=12"/>
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=aryanharnoli11&theme=tokyonight&border_radius=12)](https://git.io/streak-stats)
+
+</div>
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aryanharnoli11&theme=tokyo-night&radius=12)](https://github.com/aryanharnoli11)
+
+</div>
 
 ---
 
-## 📈 Contribution Graph
+## 🌐 Let's Connect
 
-[![Aryan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aryanharnoli11&theme=tokyo-night)](https://github.com/aryanharnoli11)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryanharnoli11)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryanharnoli)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=FFA116)](https://leetcode.com/aryanharnolileetcode1108)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanharnoli83@gmail.com)
+
+</div>
 
 ---
 
-## 🔥 GitHub Streak
+<div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=aryanharnoli11&theme=tokyonight)](https://git.io/streak-stats)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
 
----
+**⭐ Star my repos if you find them useful! Thanks for visiting ✨**
 
-⭐ If you like my work, consider giving a star to my repositories!
-
-✨ Thanks for visiting my profile ✨
+</div>
