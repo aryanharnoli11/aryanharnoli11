@@ -6,8 +6,7 @@
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=aryanharnoli11&label=Profile+Views&color=A78BFA&style=for-the-badge)](https://github.com/aryanharnoli11)
-[![GitHub followers](https://img.shields.io/github/followers/aryanharnoli11?label=Followers&style=for-the-badge&color=A78BFA)](https://github.com/aryanharnoli11)
+
 
 </div>
 
